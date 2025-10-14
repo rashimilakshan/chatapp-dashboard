@@ -1,0 +1,24 @@
+
+1. Signup Page (/signup)
+   - Endpoint: POST /api/signup
+   - Endpoint: POST /api/signup/check-email (optional)
+
+2. Login Page (/login)
+   - Endpoint: POST /api/login
+   - Endpoint: POST /api/logout
+   - Endpoint: POST /api/password/forgot (optional)
+   - Endpoint: POST /api/password/reset (optional)
+
+3. Dashboard Page (/dashboard)
+   - Endpoint: GET /api/user/profile
+   - Endpoint: PUT /api/user/profile (optional)
+   - Endpoint: PUT /api/user/password (optional)
+   - Endpoint: GET /api/dashboard/stats
+   - Endpoint: GET /api/dashboard/recent-chats
+   - Endpoint: GET /api/dashboard/online-users
+   - Endpoint: GET /api/dashboard/notifications
+
+4. Supporting Infrastructure
+   - Endpoint: GET /api/session
+   - Endpoint: GET /api/permissions (optional)
+   - Endpoint: GET /api/health (optional)
